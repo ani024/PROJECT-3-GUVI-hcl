@@ -1,0 +1,1201 @@
+City,Location,Area_sqft,Bedrooms,Bathrooms,Age_yrs,Price_INR
+Delhi,Connaught Place,602,3,2,7,5160344
+Delhi,Connaught Place,3271,5,1,18,58305575
+Delhi,Connaught Place,622,1,2,7,12787698
+Delhi,Connaught Place,2798,2,4,7,52375762
+Delhi,Saket,3815,1,2,22,68090120
+Delhi,Saket,1638,2,2,30,24617502
+Delhi,Connaught Place,879,4,1,11,13422330
+Delhi,Saket,3805,1,4,17,30782450
+Delhi,Rohini,822,5,3,26,20220378
+Delhi,Saket,2864,2,1,1,32841488
+Delhi,Saket,826,2,1,12,10827208
+Delhi,Rohini,3103,3,2,11,48534023
+Delhi,Dwarka,3245,3,1,19,80495470
+Delhi,Dwarka,2687,2,2,14,44155471
+Delhi,Saket,3121,5,2,21,45647746
+Delhi,Connaught Place,1438,1,3,12,18367574
+Delhi,Connaught Place,1364,5,3,6,27768312
+Delhi,Rohini,3133,4,2,8,26865475
+Delhi,Dwarka,3551,5,3,23,82223405
+Delhi,Rohini,2890,4,3,7,24657480
+Delhi,Rohini,872,1,1,4,21416320
+Delhi,Dwarka,3744,4,1,12,61790976
+Delhi,Rohini,2667,3,1,21,20677251
+Delhi,Saket,3648,3,1,9,66561408
+Delhi,Dwarka,2358,1,3,16,23235732
+Delhi,Connaught Place,3061,3,2,4,49747372
+Delhi,Dwarka,2709,5,1,19,39608289
+Delhi,Rohini,579,1,3,28,8150004
+Delhi,Dwarka,737,2,1,2,14683988
+Delhi,Connaught Place,3615,5,2,4,70760010
+Delhi,Dwarka,1585,5,4,30,17339900
+Delhi,Dwarka,3420,3,4,21,55527120
+Delhi,Rohini,2619,4,1,7,29757078
+Delhi,Connaught Place,1884,1,2,18,21130944
+Delhi,Connaught Place,790,1,2,2,3972910
+Delhi,Saket,790,5,2,8,15725740
+Delhi,Dwarka,2708,2,4,7,52800584
+Delhi,Rohini,1279,1,1,21,23180596
+Delhi,Saket,2234,4,4,27,12901350
+Delhi,Connaught Place,748,4,3,25,5669840
+Delhi,Dwarka,1284,2,4,4,22886016
+Delhi,Dwarka,1640,4,2,27,10610800
+Delhi,Rohini,3809,5,1,1,82704817
+Delhi,Connaught Place,882,2,2,13,17563266
+Delhi,Rohini,1375,4,1,5,22574750
+Delhi,Connaught Place,2099,3,4,9,37490239
+Delhi,Rohini,1134,2,3,6,6708744
+Delhi,Connaught Place,3563,3,1,1,82454946
+Delhi,Rohini,2559,5,2,1,52817760
+Delhi,Connaught Place,3987,2,1,19,24823062
+Delhi,Dwarka,2153,1,2,18,50554593
+Delhi,Connaught Place,3036,1,4,21,70207500
+Delhi,Saket,1568,2,3,7,19918304
+Delhi,Rohini,1036,3,4,10,6606572
+Delhi,Connaught Place,2377,5,1,2,51383609
+Delhi,Dwarka,2572,3,2,29,39701392
+Delhi,Connaught Place,1500,3,3,5,27537000
+Delhi,Saket,3005,5,1,21,66629865
+Delhi,Saket,3217,1,2,8,25034694
+Delhi,Connaught Place,3540,5,2,8,46841280
+Delhi,Dwarka,3439,3,2,21,85225298
+Delhi,Saket,2570,4,3,28,14556480
+Delhi,Connaught Place,3098,4,3,1,12751368
+Delhi,Saket,3658,2,3,5,67592524
+Delhi,Rohini,2797,1,1,2,24848548
+Delhi,Connaught Place,3918,3,2,13,32033568
+Delhi,Connaught Place,1762,3,1,28,27705688
+Delhi,Dwarka,3293,2,1,11,73585378
+Delhi,Rohini,3042,2,2,27,28363608
+Delhi,Dwarka,2188,1,2,23,32568380
+Delhi,Rohini,3785,2,3,5,28546470
+Delhi,Rohini,658,4,2,6,12556614
+Delhi,Saket,1750,2,2,0,18074000
+Delhi,Rohini,1844,3,1,30,24241224
+Delhi,Saket,3127,5,4,21,67449390
+Delhi,Saket,613,1,3,5,14113712
+Delhi,Saket,656,1,4,11,9366368
+Delhi,Rohini,2983,5,1,12,68289819
+Delhi,Dwarka,1543,1,4,0,32458548
+Delhi,Dwarka,1991,4,1,30,29504629
+Delhi,Saket,3217,1,3,16,45469078
+Delhi,Rohini,1836,4,3,17,15000120
+Delhi,Dwarka,2222,4,2,19,50323856
+Delhi,Saket,2163,5,1,9,28986363
+Delhi,Dwarka,2260,5,3,14,41755760
+Delhi,Rohini,3267,2,4,25,31232520
+Delhi,Connaught Place,1662,5,3,2,19438752
+Delhi,Saket,1420,2,2,0,7829880
+Delhi,Dwarka,2446,5,1,14,43000680
+Delhi,Dwarka,3442,4,4,12,41283348
+Delhi,Dwarka,3187,1,1,24,57146097
+Delhi,Dwarka,1220,5,4,1,27163300
+Delhi,Dwarka,3974,1,4,4,76400150
+Delhi,Saket,3593,4,4,26,78873536
+Delhi,Rohini,1151,4,4,8,13928251
+Delhi,Saket,3636,5,4,20,43046604
+Delhi,Saket,2301,1,3,7,29689803
+Delhi,Saket,1809,5,1,4,16176078
+Delhi,Dwarka,2068,2,2,2,36384392
+Delhi,Rohini,1855,5,4,13,11204200
+Delhi,Dwarka,3911,4,4,28,90496629
+Delhi,Connaught Place,3635,5,4,15,15241555
+Delhi,Saket,1723,4,4,17,37725085
+Delhi,Dwarka,2499,2,3,13,49762587
+Delhi,Connaught Place,2092,3,4,23,19681536
+Delhi,Rohini,1022,5,1,29,17283042
+Delhi,Connaught Place,843,4,2,27,16124904
+Delhi,Dwarka,705,3,4,10,7709175
+Delhi,Rohini,1838,3,4,8,32740294
+Delhi,Saket,3919,1,4,0,84944325
+Delhi,Connaught Place,1933,2,1,24,10281627
+Delhi,Connaught Place,1512,2,1,19,13597416
+Delhi,Dwarka,1017,4,1,18,11331414
+Delhi,Rohini,3365,3,3,5,80265345
+Delhi,Connaught Place,3685,2,3,3,84614970
+Delhi,Connaught Place,1777,5,4,12,18654946
+Delhi,Connaught Place,2925,2,1,22,40604850
+Delhi,Connaught Place,3761,5,1,11,80696016
+Delhi,Rohini,3209,3,1,16,48715829
+Delhi,Connaught Place,3979,4,4,3,72437695
+Delhi,Saket,3103,4,2,13,30319413
+Delhi,Saket,3022,5,4,14,55217984
+Delhi,Saket,1820,2,1,8,34163220
+Delhi,Dwarka,3573,4,4,10,17650620
+Delhi,Rohini,3985,3,2,15,43635750
+Delhi,Saket,3767,3,3,8,88652578
+Delhi,Saket,2776,1,2,2,33056608
+Delhi,Rohini,2501,5,2,22,49019600
+Delhi,Rohini,2335,1,1,9,26294435
+Delhi,Rohini,3333,2,3,21,76845648
+Delhi,Saket,2438,5,3,13,53721330
+Delhi,Saket,1941,4,3,9,23752017
+Delhi,Dwarka,994,2,3,3,21429646
+Delhi,Dwarka,1284,2,4,8,29941596
+Delhi,Saket,911,2,3,7,14416575
+Delhi,Dwarka,1738,1,2,8,9543358
+Delhi,Connaught Place,2766,3,2,20,55555110
+Delhi,Connaught Place,550,5,3,15,10827300
+Delhi,Rohini,1895,2,1,8,37244330
+Delhi,Connaught Place,3867,1,4,15,24853209
+Delhi,Connaught Place,1121,2,3,2,13599972
+Delhi,Connaught Place,2785,4,2,24,58827555
+Delhi,Rohini,2345,4,3,27,54600980
+Delhi,Rohini,1750,5,1,19,12689250
+Delhi,Dwarka,3062,2,3,21,20392920
+Delhi,Dwarka,1482,2,1,5,6056934
+Delhi,Rohini,2345,5,4,9,11886805
+Delhi,Dwarka,1680,3,4,2,19568640
+Delhi,Saket,3726,5,2,13,28913760
+Delhi,Dwarka,3152,2,3,26,27296320
+Delhi,Connaught Place,744,2,3,19,16852344
+Delhi,Saket,2298,1,4,22,32089272
+Delhi,Rohini,1615,5,4,14,10715525
+Delhi,Connaught Place,2269,3,3,0,15864848
+Delhi,Dwarka,3261,5,1,24,41841891
+Delhi,Connaught Place,3625,2,4,16,67026250
+Delhi,Saket,1243,5,4,20,24999216
+Delhi,Connaught Place,2425,3,4,10,35211000
+Delhi,Connaught Place,1158,3,4,22,23432130
+Delhi,Saket,3213,4,1,14,22121505
+Delhi,Saket,1533,3,1,24,26435052
+Delhi,Connaught Place,3193,5,4,13,18442768
+Delhi,Dwarka,2623,3,4,20,48483532
+Delhi,Connaught Place,1333,3,2,29,17912854
+Delhi,Rohini,3360,4,1,0,82803840
+Delhi,Dwarka,3407,2,3,17,15154336
+Delhi,Rohini,881,2,1,14,6914969
+Delhi,Dwarka,2541,3,3,13,50337210
+Delhi,Rohini,1498,4,2,12,15347010
+Delhi,Dwarka,785,3,4,10,16200045
+Delhi,Saket,3860,1,3,23,53202380
+Delhi,Rohini,1108,4,4,11,16501444
+Delhi,Rohini,2365,3,2,22,27966125
+Delhi,Rohini,1456,4,1,10,28389088
+Delhi,Rohini,2081,2,4,30,10848253
+Delhi,Dwarka,2557,5,3,27,18635416
+Delhi,Rohini,908,5,4,0,7920484
+Delhi,Rohini,3181,2,1,15,40347804
+Delhi,Saket,3052,4,1,27,45065832
+Delhi,Rohini,1797,4,1,19,11216874
+Delhi,Dwarka,3085,3,2,23,21474685
+Delhi,Rohini,903,1,4,5,12472236
+Delhi,Connaught Place,688,3,1,9,10833248
+Delhi,Saket,2264,2,2,16,39624528
+Delhi,Dwarka,1196,2,1,19,19775860
+Delhi,Dwarka,2538,5,2,7,48501180
+Delhi,Saket,2382,3,1,28,45841590
+Delhi,Saket,3275,5,2,2,60502350
+Delhi,Saket,2906,3,4,22,35438670
+Delhi,Rohini,3962,3,2,12,78578346
+Delhi,Connaught Place,1471,4,3,18,20145345
+Delhi,Saket,589,4,3,0,13278416
+Delhi,Connaught Place,2983,4,3,24,34423820
+Delhi,Saket,1397,2,3,21,11847957
+Delhi,Connaught Place,3070,1,3,25,56623080
+Delhi,Connaught Place,2873,3,2,2,39273910
+Delhi,Saket,3561,4,2,6,29663130
+Delhi,Saket,2674,5,3,26,25111534
+Delhi,Saket,3877,4,3,23,58538823
+Delhi,Connaught Place,2418,1,2,24,27545856
+Mumbai,Borivali,3964,5,3,2,67106556
+Mumbai,Andheri,1583,5,1,14,25449891
+Mumbai,Juhu,2894,4,3,3,33746934
+Mumbai,Borivali,602,5,3,29,14442582
+Mumbai,Bandra,3152,1,4,29,43819104
+Mumbai,Borivali,977,2,1,30,5098963
+Mumbai,Juhu,2517,1,1,7,54402438
+Mumbai,Bandra,2091,4,3,21,45376791
+Mumbai,Borivali,2905,2,4,20,21043820
+Mumbai,Borivali,3021,4,3,1,48761961
+Mumbai,Bandra,2316,4,2,27,36787344
+Mumbai,Andheri,3308,3,3,1,56388168
+Mumbai,Juhu,1277,1,4,2,13983150
+Mumbai,Andheri,707,3,2,4,15907500
+Mumbai,Bandra,781,5,2,18,8650356
+Mumbai,Bandra,1845,2,1,8,16127145
+Mumbai,Bandra,2712,3,2,3,13136928
+Mumbai,Bandra,560,3,2,18,8181040
+Mumbai,Andheri,1213,3,1,4,21584122
+Mumbai,Andheri,3554,1,4,14,56377102
+Mumbai,Andheri,2351,5,2,30,56788405
+Mumbai,Andheri,3478,5,3,14,17459560
+Mumbai,Andheri,2461,4,4,21,18548557
+Mumbai,Borivali,3417,4,1,28,22712799
+Mumbai,Juhu,2991,2,1,4,38915901
+Mumbai,Juhu,2060,5,3,14,42363900
+Mumbai,Borivali,906,1,2,13,17029176
+Mumbai,Bandra,2194,3,4,12,38682414
+Mumbai,Andheri,1780,4,3,21,21986560
+Mumbai,Juhu,1125,4,1,2,7646625
+Mumbai,Andheri,2268,1,3,25,18740484
+Mumbai,Andheri,2902,5,3,21,23230510
+Mumbai,Borivali,1948,4,1,30,26151900
+Mumbai,Juhu,1940,1,2,4,38412000
+Mumbai,Bandra,3970,1,3,27,88241190
+Mumbai,Juhu,970,3,2,25,17519170
+Mumbai,Andheri,2994,3,1,5,38784276
+Mumbai,Juhu,1891,3,1,5,16440354
+Mumbai,Borivali,785,2,1,2,16784870
+Mumbai,Bandra,2040,4,4,10,18680280
+Mumbai,Juhu,1776,3,1,28,10164048
+Mumbai,Bandra,1144,5,1,21,7633912
+Mumbai,Juhu,2314,4,4,19,42771976
+Mumbai,Borivali,1618,2,1,11,29264766
+Mumbai,Andheri,1660,5,4,16,23415960
+Mumbai,Andheri,1403,4,1,0,15009294
+Mumbai,Juhu,1365,2,3,9,20135115
+Mumbai,Andheri,531,4,4,5,4371723
+Mumbai,Borivali,2681,2,3,2,45606491
+Mumbai,Andheri,2286,1,4,29,14975586
+Mumbai,Juhu,2858,4,4,22,71381408
+Mumbai,Borivali,1685,1,4,0,24671770
+Mumbai,Bandra,3782,5,4,26,59971174
+Mumbai,Andheri,2288,1,2,13,53301248
+Mumbai,Borivali,2646,1,4,27,37485882
+Mumbai,Juhu,1407,3,2,2,29162889
+Mumbai,Andheri,2673,5,2,28,41292504
+Mumbai,Juhu,3479,2,2,3,30608242
+Mumbai,Juhu,1308,2,2,24,8461452
+Mumbai,Bandra,3665,4,4,24,82359880
+Mumbai,Borivali,3289,5,3,27,80751528
+Mumbai,Juhu,1118,4,1,15,20671820
+Mumbai,Juhu,3761,3,1,11,77566864
+Mumbai,Andheri,1771,4,4,1,10385144
+Mumbai,Juhu,3906,3,1,20,27177948
+Mumbai,Borivali,2395,5,1,14,54443140
+Mumbai,Bandra,1816,5,4,16,16240488
+Mumbai,Andheri,2345,1,3,22,15859235
+Mumbai,Bandra,660,2,4,14,13973520
+Mumbai,Bandra,1990,3,3,12,34614060
+Mumbai,Juhu,3280,5,1,25,80924160
+Mumbai,Juhu,769,3,1,17,12816154
+Mumbai,Juhu,1532,5,2,10,10218440
+Mumbai,Bandra,1932,3,4,4,45398136
+Mumbai,Andheri,1768,5,4,20,26100984
+Mumbai,Bandra,3244,5,1,20,57983256
+Mumbai,Juhu,574,3,3,5,6324332
+Mumbai,Juhu,3638,4,2,7,30948466
+Mumbai,Bandra,816,3,1,16,17696592
+Mumbai,Andheri,3211,3,2,19,52480584
+Mumbai,Bandra,1164,2,2,23,21348924
+Mumbai,Andheri,2182,3,2,14,52383274
+Mumbai,Juhu,3581,4,2,17,42388297
+Mumbai,Juhu,3812,4,2,11,86498092
+Mumbai,Borivali,2391,3,4,16,50887653
+Mumbai,Borivali,1163,2,2,27,14179296
+Mumbai,Andheri,3126,4,3,17,23010486
+Mumbai,Andheri,1667,1,2,8,31211241
+Mumbai,Bandra,3903,4,1,30,44006325
+Mumbai,Borivali,1931,1,4,1,32809621
+Mumbai,Juhu,1465,4,1,11,16638005
+Mumbai,Andheri,1805,1,3,25,15856925
+Mumbai,Bandra,656,3,4,22,5606832
+Mumbai,Borivali,2337,5,1,28,15414852
+Mumbai,Andheri,1548,2,2,17,37076148
+Mumbai,Borivali,955,3,2,9,7632360
+Mumbai,Andheri,1476,4,4,2,11264832
+Mumbai,Borivali,2944,5,1,20,61491328
+Mumbai,Bandra,3443,2,3,13,13947593
+Mumbai,Juhu,1485,5,4,5,10105425
+Mumbai,Juhu,777,5,1,12,15077685
+Mumbai,Andheri,3103,4,3,8,14062796
+Mumbai,Juhu,3729,1,3,7,91681194
+Mumbai,Andheri,3660,5,3,4,19954320
+Mumbai,Juhu,2736,3,2,26,52596864
+Mumbai,Borivali,3087,2,2,2,58643739
+Mumbai,Andheri,1701,2,1,25,17921736
+Mumbai,Andheri,1792,3,4,26,39054848
+Mumbai,Borivali,1537,1,2,9,24126289
+Mumbai,Andheri,3185,3,3,3,51147915
+Mumbai,Borivali,2138,4,4,10,21638698
+Mumbai,Borivali,3334,4,3,29,70064010
+Mumbai,Juhu,3781,1,4,2,68473910
+Mumbai,Bandra,2734,3,3,3,18107282
+Mumbai,Juhu,3207,3,3,14,76153422
+Mumbai,Borivali,1182,4,3,14,6367434
+Mumbai,Juhu,3018,4,3,20,17742822
+Mumbai,Andheri,3249,4,3,16,30027258
+Mumbai,Andheri,1084,5,4,1,8819424
+Mumbai,Andheri,1466,3,3,12,33112542
+Mumbai,Andheri,2978,2,4,30,48109590
+Mumbai,Juhu,2318,1,2,16,37143632
+Mumbai,Borivali,1787,3,2,30,13790279
+Mumbai,Andheri,3513,2,4,16,58596840
+Mumbai,Andheri,1572,3,4,6,37805028
+Mumbai,Juhu,3342,4,2,3,28229874
+Mumbai,Andheri,2351,2,4,2,34023672
+Mumbai,Juhu,3406,1,3,28,47098168
+Mumbai,Bandra,3415,2,3,16,38750005
+Mumbai,Andheri,1323,2,2,25,26708724
+Mumbai,Andheri,1978,5,3,14,43666328
+Mumbai,Bandra,3006,1,1,9,51240276
+Mumbai,Borivali,2653,4,4,26,60589214
+Mumbai,Andheri,1013,3,1,14,19514432
+Mumbai,Juhu,1025,5,2,24,8433700
+Mumbai,Borivali,2559,1,1,16,23066826
+Mumbai,Juhu,1174,2,3,29,13369512
+Mumbai,Juhu,2625,3,1,8,27384000
+Mumbai,Juhu,1012,3,1,16,9639300
+Mumbai,Bandra,1201,5,3,26,26984068
+Mumbai,Andheri,3880,1,1,1,88848120
+Mumbai,Juhu,3167,2,4,19,78978646
+Mumbai,Andheri,2539,5,3,20,35289561
+Mumbai,Borivali,1503,4,3,14,9605673
+Mumbai,Andheri,1147,4,4,15,22043046
+Mumbai,Bandra,1893,5,2,10,27378459
+Mumbai,Juhu,2133,2,3,16,47787732
+Mumbai,Andheri,1807,2,4,3,23064548
+Mumbai,Borivali,1515,2,1,1,20466135
+Mumbai,Borivali,3020,4,2,30,27883660
+Mumbai,Juhu,2866,3,2,24,26427386
+Mumbai,Borivali,2608,4,4,28,36798880
+Mumbai,Borivali,594,1,4,16,11275308
+Mumbai,Bandra,1381,5,3,1,7810936
+Mumbai,Juhu,2527,5,4,9,54547822
+Mumbai,Andheri,3970,1,4,4,50284020
+Mumbai,Juhu,3628,4,3,1,62133128
+Mumbai,Andheri,2835,5,2,11,62732880
+Mumbai,Juhu,801,4,4,24,17635617
+Mumbai,Juhu,3880,5,1,4,27811840
+Mumbai,Borivali,2028,3,3,24,17698356
+Mumbai,Bandra,2967,5,4,16,15781473
+Mumbai,Andheri,659,2,3,25,12865657
+Mumbai,Borivali,1110,5,2,10,26738790
+Mumbai,Juhu,1165,4,3,18,17500630
+Mumbai,Borivali,3402,5,3,15,15462090
+Mumbai,Juhu,1856,1,4,18,26134336
+Mumbai,Andheri,2944,4,3,30,67579520
+Mumbai,Bandra,3454,1,4,5,73148812
+Mumbai,Borivali,1105,2,1,18,8399105
+Mumbai,Bandra,577,4,3,13,5171074
+Mumbai,Borivali,3328,2,4,16,79991808
+Mumbai,Borivali,3974,1,2,16,42895356
+Mumbai,Juhu,3212,4,4,10,31072888
+Mumbai,Borivali,2683,3,3,21,33972146
+Mumbai,Borivali,1287,2,3,17,17736147
+Mumbai,Bandra,1719,3,2,22,34419537
+Mumbai,Juhu,2465,3,3,9,19702745
+Mumbai,Borivali,2116,3,2,9,11379848
+Mumbai,Juhu,3425,1,3,29,63345375
+Mumbai,Juhu,3561,4,2,6,77088528
+Mumbai,Juhu,2802,3,2,3,67735548
+Mumbai,Bandra,1493,1,2,20,17362097
+Mumbai,Andheri,910,4,3,22,17725890
+Mumbai,Andheri,3290,2,1,30,72488570
+Mumbai,Bandra,2166,4,4,20,22818810
+Mumbai,Juhu,1815,3,1,29,12579765
+Mumbai,Bandra,2691,1,2,13,26264160
+Mumbai,Andheri,3925,4,4,5,52928625
+Mumbai,Andheri,537,3,1,29,8043186
+Mumbai,Juhu,2361,5,4,28,19825317
+Mumbai,Borivali,1617,2,1,10,15076908
+Mumbai,Borivali,3155,3,2,0,47470130
+Mumbai,Juhu,2825,2,2,19,70424425
+Mumbai,Borivali,3887,4,3,2,66599858
+Mumbai,Andheri,1256,2,4,10,15232768
+Mumbai,Andheri,1568,4,2,14,19988864
+Mumbai,Juhu,1736,5,1,8,27395816
+Mumbai,Bandra,754,1,4,9,6961682
+Mumbai,Borivali,3310,5,3,22,25973570
+Bangalore,Indiranagar,2005,5,2,7,16793880
+Bangalore,HSR Layout,1127,4,3,13,24790619
+Bangalore,HSR Layout,3602,5,2,24,43613016
+Bangalore,Whitefield,2652,4,3,2,59632872
+Bangalore,Whitefield,752,5,2,18,16231920
+Bangalore,Koramangala,1173,3,4,3,12586290
+Bangalore,HSR Layout,872,5,4,25,5077656
+Bangalore,HSR Layout,1040,5,4,14,23377120
+Bangalore,Whitefield,2788,4,3,23,13139844
+Bangalore,HSR Layout,1542,1,2,18,9858006
+Bangalore,Whitefield,2235,3,1,17,13351890
+Bangalore,Whitefield,2433,1,3,13,24079401
+Bangalore,Koramangala,3636,4,3,28,60113988
+Bangalore,HSR Layout,2046,4,1,21,44338866
+Bangalore,Koramangala,3176,3,1,5,68614304
+Bangalore,HSR Layout,2666,2,2,26,10965258
+Bangalore,Whitefield,1722,4,4,17,28289016
+Bangalore,Koramangala,1513,4,3,4,19717416
+Bangalore,Koramangala,3469,1,1,25,61529653
+Bangalore,Whitefield,1485,2,1,3,34841070
+Bangalore,Whitefield,2328,5,1,7,12685272
+Bangalore,HSR Layout,2297,2,2,24,13435153
+Bangalore,Koramangala,2563,3,2,26,58633751
+Bangalore,Indiranagar,2865,5,3,7,39789120
+Bangalore,Koramangala,3204,5,2,13,44362584
+Bangalore,Indiranagar,749,5,2,20,13480502
+Bangalore,HSR Layout,692,3,4,25,14660020
+Bangalore,Indiranagar,3352,4,4,4,46344752
+Bangalore,HSR Layout,1253,5,4,7,14264152
+Bangalore,Indiranagar,3398,2,4,29,20007424
+Bangalore,HSR Layout,2206,5,2,12,26377142
+Bangalore,Indiranagar,1332,3,1,29,24959016
+Bangalore,Indiranagar,878,5,2,1,11234888
+Bangalore,HSR Layout,3259,5,1,27,20805456
+Bangalore,Koramangala,3795,5,2,15,41152980
+Bangalore,Indiranagar,1741,1,2,29,17803466
+Bangalore,Whitefield,3559,4,2,22,84721995
+Bangalore,Koramangala,2124,2,3,24,28196100
+Bangalore,HSR Layout,2409,5,3,9,30281130
+Bangalore,Indiranagar,2600,4,4,3,50398400
+Bangalore,Indiranagar,1332,3,3,13,7323336
+Bangalore,Koramangala,3536,2,1,8,78251680
+Bangalore,HSR Layout,1709,2,2,10,19716733
+Bangalore,HSR Layout,2833,2,4,17,42667813
+Bangalore,Indiranagar,3626,4,4,14,34490512
+Bangalore,Indiranagar,1193,2,4,5,25964452
+Bangalore,Whitefield,2646,1,1,30,14788494
+Bangalore,Whitefield,2189,2,2,2,19587172
+Bangalore,Whitefield,1395,5,4,11,8342100
+Bangalore,HSR Layout,3200,4,1,0,68604800
+Bangalore,HSR Layout,548,1,3,17,7339912
+Bangalore,Whitefield,2557,4,2,3,18297892
+Bangalore,Koramangala,1487,2,3,26,23218018
+Bangalore,Indiranagar,3756,4,1,11,64993824
+Bangalore,HSR Layout,2814,2,2,9,18687774
+Bangalore,Whitefield,882,4,4,12,19501020
+Bangalore,HSR Layout,729,1,2,2,14856291
+Bangalore,HSR Layout,3141,3,1,28,66922146
+Bangalore,Whitefield,1441,2,4,8,7961525
+Bangalore,Whitefield,3303,3,1,5,47249415
+Bangalore,Whitefield,1348,5,2,24,22984748
+Bangalore,Whitefield,1725,2,2,18,28895475
+Bangalore,Indiranagar,2072,2,1,16,31769976
+Bangalore,Whitefield,900,4,2,26,5841000
+Bangalore,Indiranagar,2978,5,4,24,43758732
+Bangalore,Whitefield,3097,3,4,15,35538075
+Bangalore,Indiranagar,2765,4,4,5,64139705
+Bangalore,HSR Layout,851,5,3,25,10275825
+Bangalore,Whitefield,836,3,2,12,20708556
+Bangalore,Koramangala,3529,4,3,11,26435739
+Bangalore,Whitefield,521,3,4,11,6689119
+Bangalore,Whitefield,1042,1,2,13,19492694
+Bangalore,HSR Layout,923,1,1,11,20453680
+Bangalore,Whitefield,2945,5,3,27,48954735
+Bangalore,Whitefield,1695,4,4,24,11483625
+Bangalore,Koramangala,2842,5,2,21,46821950
+Bangalore,Koramangala,1068,3,3,8,21528744
+Bangalore,Koramangala,759,2,4,8,13508682
+Bangalore,Indiranagar,2483,1,3,8,29994640
+Bangalore,HSR Layout,2932,5,2,14,22004660
+Bangalore,Koramangala,1747,1,4,10,42490534
+Bangalore,HSR Layout,3793,3,4,10,68691230
+Bangalore,Koramangala,1730,3,2,15,24730350
+Bangalore,Koramangala,2131,3,3,23,52716678
+Bangalore,HSR Layout,2858,2,3,12,37679872
+Bangalore,HSR Layout,1995,1,2,18,43648605
+Bangalore,Koramangala,3292,5,1,30,62962792
+Bangalore,Koramangala,2295,3,1,26,39946770
+Bangalore,HSR Layout,1070,3,2,8,9683500
+Bangalore,HSR Layout,3732,4,1,14,88049076
+Bangalore,HSR Layout,2884,4,4,17,15008336
+Bangalore,Indiranagar,3373,5,1,3,40927982
+Bangalore,Indiranagar,1181,5,1,18,20188014
+Bangalore,Indiranagar,3761,4,1,0,27195791
+Bangalore,Indiranagar,1409,5,2,14,22908931
+Bangalore,HSR Layout,2396,5,2,11,11510384
+Bangalore,HSR Layout,928,3,4,29,6322464
+Bangalore,Whitefield,3905,2,3,9,59516105
+Bangalore,HSR Layout,3712,2,4,11,72762624
+Bangalore,Whitefield,2294,4,3,2,31746666
+Bangalore,Whitefield,3818,1,1,27,58190138
+Bangalore,Whitefield,3273,2,2,16,31800468
+Bangalore,Koramangala,1855,5,4,30,35504700
+Bangalore,Koramangala,3767,4,2,5,94126029
+Bangalore,HSR Layout,2120,1,2,14,49618600
+Bangalore,HSR Layout,2092,1,2,6,27447040
+Bangalore,Whitefield,2864,1,2,11,42046384
+Bangalore,Koramangala,2374,1,3,21,47572586
+Bangalore,Indiranagar,2945,4,4,18,22803135
+Bangalore,Indiranagar,1941,4,2,26,26680986
+Bangalore,Whitefield,3252,2,3,3,38428884
+Bangalore,Indiranagar,979,2,3,22,8450728
+Bangalore,HSR Layout,2213,5,2,18,36676049
+Bangalore,HSR Layout,1260,4,2,17,11928420
+Bangalore,HSR Layout,1683,2,2,10,31603374
+Bangalore,Whitefield,1970,1,4,4,20474210
+Bangalore,HSR Layout,2800,5,4,13,56313600
+Bangalore,HSR Layout,3408,4,4,5,22860864
+Bangalore,Whitefield,3759,2,3,1,48889554
+Bangalore,Koramangala,2702,3,2,24,51297470
+Bangalore,HSR Layout,2751,5,1,18,21298242
+Bangalore,Indiranagar,3674,5,3,17,19703662
+Bangalore,HSR Layout,2737,2,4,3,33147807
+Bangalore,Indiranagar,632,4,3,11,4329200
+Bangalore,HSR Layout,980,2,2,25,22799700
+Bangalore,Indiranagar,3411,5,4,5,82512090
+Bangalore,Koramangala,3714,2,2,25,22079730
+Bangalore,Indiranagar,2680,3,2,10,36418520
+Bangalore,Indiranagar,2845,3,1,4,49750515
+Bangalore,Whitefield,1635,2,2,7,14374920
+Bangalore,Indiranagar,3893,2,4,15,33705594
+Bangalore,Indiranagar,3071,4,4,14,19881654
+Bangalore,Whitefield,2150,5,3,22,34599950
+Bangalore,HSR Layout,2499,3,1,27,17622948
+Bangalore,HSR Layout,3100,3,1,25,66687200
+Bangalore,HSR Layout,1392,4,2,15,17816208
+Bangalore,Indiranagar,3892,3,3,17,89270804
+Bangalore,Koramangala,2818,4,3,28,15741348
+Bangalore,Whitefield,907,4,1,3,8322632
+Bangalore,HSR Layout,2369,1,4,6,19714818
+Bangalore,Indiranagar,1151,3,1,20,18197310
+Bangalore,Indiranagar,837,3,2,1,14218119
+Bangalore,Indiranagar,3473,2,4,20,24269324
+Bangalore,Whitefield,504,2,4,2,4207392
+Bangalore,Koramangala,2627,4,1,0,40082766
+Bangalore,Whitefield,2229,2,4,2,25637958
+Bangalore,HSR Layout,865,1,1,10,13878060
+Bangalore,Indiranagar,1061,4,2,20,9210541
+Bangalore,Whitefield,2672,5,1,19,25055344
+Bangalore,HSR Layout,1938,2,2,29,33895620
+Bangalore,HSR Layout,1389,1,1,4,11160615
+Bangalore,HSR Layout,1939,4,3,25,16638559
+Bangalore,Koramangala,1634,1,2,17,38714362
+Bangalore,Indiranagar,3690,1,3,6,77360850
+Bangalore,Koramangala,3563,4,3,20,20622644
+Bangalore,Koramangala,2527,4,1,7,51474990
+Bangalore,Whitefield,2663,1,3,29,38267310
+Bangalore,Koramangala,2084,5,4,11,45645852
+Bangalore,Koramangala,3624,4,1,0,84243504
+Bangalore,Whitefield,556,3,2,1,3325436
+Bangalore,HSR Layout,2575,3,4,13,44241075
+Bangalore,Whitefield,3123,5,2,8,21045897
+Bangalore,Indiranagar,823,5,2,25,7481893
+Bangalore,Indiranagar,2100,5,1,9,38503500
+Bangalore,Koramangala,737,2,1,29,13440669
+Bangalore,Whitefield,2357,5,1,9,22992535
+Bangalore,Whitefield,551,2,1,5,11166566
+Bangalore,Indiranagar,2642,5,3,5,42760770
+Bangalore,Koramangala,3571,3,1,24,17715731
+Bangalore,Indiranagar,3805,4,3,16,23180060
+Bangalore,Indiranagar,3417,5,1,15,64632555
+Bangalore,Indiranagar,727,4,2,11,6654958
+Bangalore,Indiranagar,3667,1,1,7,75807891
+Bangalore,Whitefield,680,1,2,1,13231440
+Bangalore,Indiranagar,2068,2,2,29,10666744
+Bangalore,HSR Layout,1419,3,2,13,20551377
+Bangalore,Indiranagar,3883,1,3,3,79407350
+Bangalore,Whitefield,1234,2,1,30,21147058
+Bangalore,Whitefield,2405,3,3,10,16426150
+Bangalore,HSR Layout,532,3,2,9,11956168
+Bangalore,Indiranagar,3529,5,2,14,56700443
+Bangalore,HSR Layout,3664,2,2,4,15418112
+Bangalore,HSR Layout,597,2,3,20,2575458
+Bangalore,Indiranagar,505,4,3,3,5415115
+Bangalore,Koramangala,2219,4,1,4,29222011
+Bangalore,Whitefield,679,2,4,22,11003195
+Bangalore,HSR Layout,3563,1,1,16,29836562
+Bangalore,HSR Layout,806,5,1,13,6676098
+Bangalore,Koramangala,1694,3,3,29,28587944
+Bangalore,Indiranagar,1802,4,3,7,11617494
+Bangalore,Koramangala,1057,5,1,4,7887334
+Bangalore,Koramangala,2341,4,3,13,18624996
+Bangalore,Indiranagar,3655,2,4,9,70110210
+Bangalore,Indiranagar,3991,1,1,5,55746288
+Bangalore,Whitefield,1380,3,2,2,16743540
+Bangalore,Indiranagar,2123,5,1,21,29280416
+Bangalore,Indiranagar,3859,2,1,30,66571609
+Bangalore,HSR Layout,2777,5,2,3,53151780
+Bangalore,Whitefield,3792,2,1,0,22827840
+Bangalore,Koramangala,1035,2,4,11,25515855
+Hyderabad,Banjara Hills,2885,5,3,29,18628445
+Hyderabad,Banjara Hills,764,2,4,25,6280080
+Hyderabad,Banjara Hills,3970,3,1,1,75846850
+Hyderabad,Banjara Hills,1188,5,4,26,20128284
+Hyderabad,Gachibowli,620,4,4,5,9670760
+Hyderabad,Hitech City,1266,3,3,14,11229420
+Hyderabad,Banjara Hills,3015,5,2,20,41215050
+Hyderabad,Gachibowli,2187,5,4,1,15033438
+Hyderabad,Begumpet,2068,2,4,6,43901572
+Hyderabad,Hitech City,3083,5,1,12,48609661
+Hyderabad,Gachibowli,2730,4,3,29,61520550
+Hyderabad,Begumpet,2090,3,2,0,30196320
+Hyderabad,Hitech City,620,3,1,25,12062720
+Hyderabad,Begumpet,3640,5,2,5,26502840
+Hyderabad,Hitech City,3190,2,3,17,18604080
+Hyderabad,Hitech City,2858,4,3,29,27699736
+Hyderabad,Hitech City,1468,5,3,25,23129808
+Hyderabad,Banjara Hills,3381,3,2,18,34378008
+Hyderabad,Gachibowli,2720,3,2,15,14260960
+Hyderabad,Banjara Hills,730,2,2,0,15512500
+Hyderabad,Gachibowli,502,3,2,25,4154050
+Hyderabad,Begumpet,3436,2,3,1,16211048
+Hyderabad,Hitech City,2902,2,1,27,61652990
+Hyderabad,Begumpet,797,3,4,18,5826070
+Hyderabad,Begumpet,1736,3,2,5,31794840
+Hyderabad,Gachibowli,3159,3,2,22,70805826
+Hyderabad,Begumpet,1414,5,2,12,19870942
+Hyderabad,Begumpet,1021,2,1,30,23248170
+Hyderabad,Gachibowli,3984,5,1,5,94576176
+Hyderabad,Begumpet,3812,5,2,20,85888172
+Hyderabad,Banjara Hills,2532,2,3,23,16582068
+Hyderabad,Hitech City,1920,3,2,20,13261440
+Hyderabad,Begumpet,2329,1,3,6,28357904
+Hyderabad,Banjara Hills,1935,3,1,23,7819335
+Hyderabad,Banjara Hills,2080,4,4,5,36537280
+Hyderabad,Gachibowli,2051,3,4,3,40427261
+Hyderabad,Hitech City,1166,4,1,25,5939604
+Hyderabad,Begumpet,582,3,3,30,4324842
+Hyderabad,Banjara Hills,1900,2,4,5,12268300
+Hyderabad,Banjara Hills,1884,5,4,22,9448260
+Hyderabad,Gachibowli,3177,2,4,5,18280458
+Hyderabad,Banjara Hills,1856,2,2,13,41123392
+Hyderabad,Begumpet,3205,3,3,7,22890110
+Hyderabad,Banjara Hills,2109,5,4,4,12202674
+Hyderabad,Begumpet,515,4,1,9,12608230
+Hyderabad,Gachibowli,1317,1,1,6,12639249
+Hyderabad,Begumpet,835,4,1,9,14215040
+Hyderabad,Gachibowli,2503,3,1,20,54637987
+Hyderabad,Gachibowli,1257,3,4,11,12712041
+Hyderabad,Gachibowli,682,3,4,14,8614342
+Hyderabad,Hitech City,3928,3,1,4,28155904
+Hyderabad,Banjara Hills,3236,3,4,24,75476464
+Hyderabad,Hitech City,2767,1,4,26,58447341
+Hyderabad,Gachibowli,2693,4,2,15,37141856
+Hyderabad,Banjara Hills,2117,1,2,3,39617538
+Hyderabad,Hitech City,1184,2,2,4,6391232
+Hyderabad,Gachibowli,820,4,2,26,20132640
+Hyderabad,Hitech City,3916,5,3,10,24259620
+Hyderabad,Banjara Hills,2089,5,4,17,30679054
+Hyderabad,Begumpet,2628,4,1,25,64165248
+Hyderabad,Gachibowli,960,4,2,4,21663360
+Hyderabad,Banjara Hills,932,5,1,25,12464568
+Hyderabad,Begumpet,2183,3,4,20,43465713
+Hyderabad,Gachibowli,653,2,3,12,5689589
+Hyderabad,Gachibowli,658,4,3,22,7753872
+Hyderabad,Banjara Hills,3554,4,3,28,57589016
+Hyderabad,Banjara Hills,1883,3,3,8,37865247
+Hyderabad,Banjara Hills,1433,2,3,23,26537727
+Hyderabad,Begumpet,1603,4,1,6,29613822
+Hyderabad,Hitech City,3874,4,4,24,81059576
+Hyderabad,Begumpet,3862,1,2,2,54817228
+Hyderabad,Gachibowli,1055,5,1,5,10883380
+Hyderabad,Hitech City,3928,1,2,1,74459168
+Hyderabad,Banjara Hills,1976,2,3,11,37960936
+Hyderabad,Gachibowli,3102,1,1,7,50264808
+Hyderabad,Gachibowli,2933,4,2,30,57343083
+Hyderabad,Begumpet,1910,2,3,23,13295510
+Hyderabad,Begumpet,612,4,1,5,13923612
+Hyderabad,Hitech City,1406,2,2,8,24489708
+Hyderabad,Banjara Hills,3696,1,4,29,30806160
+Hyderabad,Hitech City,2962,1,2,8,70892508
+Hyderabad,Begumpet,3419,3,4,28,55852784
+Hyderabad,Begumpet,2380,3,2,14,33082000
+Hyderabad,Gachibowli,2894,1,1,16,47062228
+Hyderabad,Begumpet,1722,1,4,2,25862718
+Hyderabad,Begumpet,3123,3,3,8,43066170
+Hyderabad,Hitech City,1114,5,2,28,6528040
+Hyderabad,Gachibowli,3205,3,2,23,15492970
+Hyderabad,Gachibowli,1710,3,4,12,28594620
+Hyderabad,Banjara Hills,2888,5,2,10,32593968
+Hyderabad,Gachibowli,3251,3,3,27,31112070
+Hyderabad,Hitech City,1703,1,4,4,21244925
+Hyderabad,Hitech City,3284,3,1,7,51365044
+Hyderabad,Hitech City,3548,3,4,25,52709088
+Hyderabad,Begumpet,1567,5,3,14,12315053
+Hyderabad,Gachibowli,719,5,1,15,7458906
+Hyderabad,Banjara Hills,3288,4,3,13,18975048
+Hyderabad,Hitech City,1062,2,3,13,24062796
+Hyderabad,Gachibowli,1086,3,2,24,7219728
+Hyderabad,Gachibowli,1862,2,3,20,10985800
+Hyderabad,Banjara Hills,2351,3,2,24,22390924
+Hyderabad,Hitech City,2505,1,2,19,45618555
+Hyderabad,Gachibowli,2152,4,4,12,8935104
+Hyderabad,Banjara Hills,2686,2,3,30,11982246
+Hyderabad,Begumpet,3600,5,2,0,14886000
+Hyderabad,Hitech City,1426,3,3,4,10502490
+Hyderabad,Gachibowli,2561,5,3,5,15721979
+Hyderabad,Banjara Hills,1721,3,4,23,36223608
+Hyderabad,Begumpet,2276,2,3,28,45661112
+Hyderabad,Begumpet,3572,2,2,30,61502696
+Hyderabad,Banjara Hills,1435,2,2,6,6770330
+Hyderabad,Hitech City,1004,3,1,12,25081928
+Hyderabad,Begumpet,3659,5,1,19,20384289
+Hyderabad,Banjara Hills,3177,1,1,22,24761538
+Hyderabad,Gachibowli,2319,4,1,17,28479639
+Hyderabad,Gachibowli,3374,2,2,22,83182596
+Hyderabad,Banjara Hills,1733,4,1,21,36477917
+Hyderabad,Begumpet,3050,5,2,13,22682850
+Hyderabad,Banjara Hills,1657,1,1,15,17413413
+Hyderabad,Hitech City,3686,3,2,11,64232236
+Hyderabad,Begumpet,1156,1,4,29,12490580
+Hyderabad,Gachibowli,1854,2,1,0,12822264
+Hyderabad,Banjara Hills,3921,5,4,4,27254871
+Hyderabad,Banjara Hills,3463,1,3,20,40080762
+Hyderabad,Gachibowli,1712,3,4,1,12446240
+Hyderabad,Hitech City,661,3,3,25,9416606
+Hyderabad,Gachibowli,3525,1,1,27,19398075
+Hyderabad,Banjara Hills,3989,2,2,10,62687135
+Hyderabad,Gachibowli,3046,3,1,11,46390580
+Hyderabad,Hitech City,966,4,4,30,18314394
+Hyderabad,Begumpet,3923,4,4,25,69903937
+Hyderabad,Hitech City,963,2,1,30,8881749
+Hyderabad,Banjara Hills,2204,5,4,25,49905172
+Hyderabad,Gachibowli,1242,5,4,24,19561500
+Hyderabad,Banjara Hills,3303,2,4,29,66040182
+Hyderabad,Banjara Hills,2184,4,1,2,27457248
+Hyderabad,Begumpet,550,5,2,30,8296750
+Hyderabad,Banjara Hills,2272,2,4,11,37740192
+Hyderabad,Hitech City,3936,5,1,0,35982912
+Hyderabad,Gachibowli,3989,4,2,2,80218790
+Hyderabad,Begumpet,1486,3,3,1,30627946
+Hyderabad,Hitech City,2754,4,4,26,32221800
+Hyderabad,Banjara Hills,2380,4,4,2,48392540
+Hyderabad,Gachibowli,1794,1,4,23,8220108
+Hyderabad,Banjara Hills,2152,4,1,17,47326784
+Hyderabad,Banjara Hills,3882,1,3,28,80190474
+Hyderabad,Hitech City,3181,4,3,11,18379818
+Hyderabad,Hitech City,3958,4,3,17,96211064
+Hyderabad,Gachibowli,3435,3,4,3,24704520
+Hyderabad,Hitech City,508,3,3,26,12579604
+Hyderabad,Begumpet,2743,5,3,22,20525869
+Hyderabad,Banjara Hills,1172,4,2,26,20403348
+Hyderabad,Banjara Hills,1541,5,2,6,12260196
+Hyderabad,Gachibowli,1383,4,2,22,20845959
+Hyderabad,Banjara Hills,3601,4,1,29,89124750
+Hyderabad,Banjara Hills,3662,4,4,21,85361220
+Hyderabad,Hitech City,2543,1,1,17,46236826
+Hyderabad,Gachibowli,2582,2,2,23,21187892
+Hyderabad,Banjara Hills,2086,5,3,16,34635944
+Hyderabad,Gachibowli,2994,2,3,12,45610596
+Hyderabad,Begumpet,2354,2,2,13,55891022
+Hyderabad,Begumpet,3953,5,3,22,87515467
+Hyderabad,Hitech City,1322,2,3,21,20245108
+Hyderabad,Hitech City,3409,2,3,22,26525429
+Hyderabad,Begumpet,2803,4,4,21,60247682
+Hyderabad,Begumpet,3970,4,1,16,29727360
+Hyderabad,Banjara Hills,2060,2,1,21,12059240
+Hyderabad,Hitech City,1593,2,3,21,19450530
+Hyderabad,Hitech City,3938,1,3,6,85584554
+Hyderabad,Banjara Hills,1969,4,1,19,44127259
+Hyderabad,Hitech City,3540,5,4,7,73423140
+Hyderabad,Begumpet,3338,1,4,12,58915700
+Hyderabad,Begumpet,2761,1,1,23,33780835
+Hyderabad,Hitech City,3041,4,2,29,75316447
+Hyderabad,Begumpet,3592,5,2,24,37141280
+Hyderabad,Begumpet,2338,2,1,5,22664572
+Hyderabad,Banjara Hills,2045,1,4,8,45476710
+Hyderabad,Begumpet,1032,2,3,0,15305592
+Hyderabad,Gachibowli,3406,2,1,4,49628826
+Hyderabad,Banjara Hills,3668,5,3,15,83502020
+Hyderabad,Begumpet,798,3,2,30,7999950
+Hyderabad,Banjara Hills,3720,5,2,13,81077400
+Hyderabad,Gachibowli,876,3,2,28,9628116
+Hyderabad,Begumpet,1856,3,3,6,45024704
+Hyderabad,Gachibowli,2799,1,1,21,42928263
+Hyderabad,Gachibowli,1484,5,2,30,7874104
+Hyderabad,Begumpet,2062,1,4,8,44749524
+Hyderabad,Begumpet,601,5,3,16,12422670
+Hyderabad,Gachibowli,2493,1,3,28,25697844
+Hyderabad,Begumpet,2604,1,1,5,56319312
+Hyderabad,Banjara Hills,3067,1,2,21,75531009
+Hyderabad,Hitech City,3307,4,1,6,71500647
+Hyderabad,Gachibowli,3148,1,2,0,59959956
+Hyderabad,Begumpet,655,1,1,1,6439960
+Hyderabad,Begumpet,2785,1,2,29,34742875
+Hyderabad,Gachibowli,2089,4,4,13,30012663
+Hyderabad,Banjara Hills,2095,1,1,20,50828890
+Hyderabad,Banjara Hills,3596,5,1,22,22935288
+Hyderabad,Begumpet,2559,1,3,25,35503566
+Hyderabad,Banjara Hills,1653,4,4,12,8279877
+Chennai,OMR,1140,5,2,4,19165680
+Chennai,Velachery,3097,2,3,21,50251922
+Chennai,Adyar,2767,5,2,3,14853256
+Chennai,Adyar,2845,5,4,17,62422145
+Chennai,Adyar,1748,2,3,6,30626708
+Chennai,T. Nagar,1159,2,2,19,14233679
+Chennai,T. Nagar,969,2,1,27,21302496
+Chennai,OMR,3140,5,1,9,19489980
+Chennai,Velachery,902,2,4,30,13386582
+Chennai,Velachery,1025,2,1,9,24907500
+Chennai,Adyar,1292,3,4,14,19068628
+Chennai,Velachery,3340,5,2,18,75397160
+Chennai,Velachery,3808,3,4,5,15833664
+Chennai,Velachery,1508,2,4,8,23794732
+Chennai,T. Nagar,3283,3,4,14,61040819
+Chennai,Velachery,3673,3,4,17,27789918
+Chennai,T. Nagar,3144,5,1,26,41485080
+Chennai,T. Nagar,2706,2,3,23,66386298
+Chennai,Adyar,3479,1,1,27,71733501
+Chennai,Adyar,3828,5,4,24,89322552
+Chennai,T. Nagar,650,5,3,17,14094600
+Chennai,OMR,3178,2,3,12,35965426
+Chennai,Velachery,1048,4,1,12,16687304
+Chennai,Adyar,3214,2,2,24,67002258
+Chennai,T. Nagar,2327,2,2,18,52450580
+Chennai,T. Nagar,3514,4,3,1,39251380
+Chennai,OMR,1449,1,3,11,16906932
+Chennai,Adyar,3238,2,3,12,62784820
+Chennai,OMR,690,1,3,3,14547960
+Chennai,Velachery,3919,3,2,12,64283357
+Chennai,Velachery,2907,1,3,12,32857821
+Chennai,OMR,1945,3,4,25,38505165
+Chennai,Adyar,2555,2,4,5,29474480
+Chennai,Adyar,2607,3,2,4,26393268
+Chennai,T. Nagar,1983,5,1,21,22897701
+Chennai,OMR,3822,3,1,15,75251358
+Chennai,OMR,1363,5,2,20,23803432
+Chennai,Adyar,1498,1,2,18,35068180
+Chennai,T. Nagar,1051,5,1,28,23912352
+Chennai,T. Nagar,729,2,3,29,7216371
+Chennai,OMR,2954,5,1,28,39252752
+Chennai,Adyar,1387,4,4,27,27439021
+Chennai,T. Nagar,1398,4,2,25,32282616
+Chennai,T. Nagar,3052,5,3,5,46475856
+Chennai,OMR,2943,5,1,7,48244599
+Chennai,OMR,1041,1,1,6,21994248
+Chennai,OMR,3885,2,1,5,76118805
+Chennai,Adyar,3710,5,1,2,73465420
+Chennai,T. Nagar,2971,5,1,28,53890969
+Chennai,OMR,2017,1,4,7,39932566
+Chennai,OMR,1935,5,1,13,16228845
+Chennai,Velachery,2454,2,1,9,57924216
+Chennai,OMR,1555,2,1,22,6582315
+Chennai,Adyar,2628,1,4,20,28201068
+Chennai,Velachery,2174,3,1,4,39047214
+Chennai,Velachery,1570,5,4,18,25090170
+Chennai,Velachery,3287,4,2,13,72613117
+Chennai,OMR,1232,3,4,8,17307136
+Chennai,Velachery,3671,4,2,27,29008242
+Chennai,T. Nagar,2329,2,1,6,48110153
+Chennai,OMR,3719,3,1,5,62293250
+Chennai,Adyar,3794,1,2,15,89796392
+Chennai,OMR,861,1,3,7,13906011
+Chennai,Adyar,2994,1,4,29,51281232
+Chennai,Velachery,3414,5,1,30,33262602
+Chennai,OMR,2298,1,2,27,48207444
+Chennai,Velachery,1297,1,2,19,12390241
+Chennai,Adyar,1973,2,1,5,13505185
+Chennai,Velachery,3693,4,3,21,62588964
+Chennai,OMR,2900,2,1,23,18119200
+Chennai,Adyar,2751,3,3,11,35928060
+Chennai,T. Nagar,2983,2,4,29,51414988
+Chennai,Adyar,1569,2,4,16,11748672
+Chennai,Adyar,2560,3,3,30,20055040
+Chennai,Velachery,2703,5,3,22,50027124
+Chennai,OMR,2806,4,2,24,42454780
+Chennai,OMR,3291,4,1,15,25699419
+Chennai,Velachery,776,4,2,21,8950384
+Chennai,Velachery,2189,3,1,22,27644881
+Chennai,T. Nagar,1676,1,4,21,25485256
+Chennai,Adyar,2771,2,4,10,43183264
+Chennai,T. Nagar,2849,3,2,30,29148119
+Chennai,OMR,3519,2,2,23,41985189
+Chennai,Velachery,1346,2,2,26,16396972
+Chennai,Velachery,1138,1,1,29,7477798
+Chennai,OMR,3014,1,1,27,59686242
+Chennai,Velachery,3042,3,4,28,69433650
+Chennai,Velachery,2510,2,3,12,28305270
+Chennai,T. Nagar,721,5,4,15,15659399
+Chennai,Adyar,2558,3,4,27,24881666
+Chennai,OMR,993,5,4,10,4245075
+Chennai,Adyar,3261,2,4,18,23808561
+Chennai,Velachery,1981,5,3,5,43532475
+Chennai,Velachery,1471,3,4,30,35434919
+Chennai,Velachery,1998,2,4,13,21774204
+Chennai,OMR,3370,3,3,27,57714620
+Chennai,Velachery,2346,2,2,18,26953194
+Chennai,Adyar,3452,3,2,17,62695224
+Chennai,OMR,1303,2,2,15,5627657
+Chennai,T. Nagar,2226,4,2,28,54904290
+Chennai,Velachery,3716,4,3,8,83312720
+Chennai,Adyar,2131,1,2,1,23568860
+Chennai,Velachery,2451,1,4,23,36681666
+Chennai,Velachery,1978,3,3,11,9195722
+Chennai,OMR,996,3,2,18,22778520
+Chennai,T. Nagar,3696,3,3,10,76603296
+Chennai,OMR,3673,4,1,12,88548684
+Chennai,Velachery,2399,2,2,20,36116945
+Chennai,OMR,3085,5,4,27,19549645
+Chennai,Adyar,1163,3,2,10,16727429
+Chennai,Velachery,3409,3,4,8,63332402
+Chennai,Velachery,3563,5,4,13,33784366
+Chennai,T. Nagar,3998,1,2,23,46728624
+Chennai,Velachery,3546,1,2,5,60317460
+Chennai,Adyar,891,1,4,17,5134833
+Chennai,Adyar,3657,4,1,3,46078200
+Chennai,T. Nagar,845,4,3,7,10229570
+Chennai,Velachery,2315,2,2,16,22200850
+Chennai,Adyar,643,3,3,27,12604086
+Chennai,OMR,2714,3,4,4,58815094
+Chennai,T. Nagar,2920,5,4,20,72518200
+Chennai,OMR,2644,5,3,29,40654144
+Chennai,OMR,2710,2,1,14,38178480
+Chennai,Velachery,2188,3,2,9,9506860
+Chennai,Adyar,2643,2,3,9,51205482
+Chennai,Adyar,3317,4,4,9,14259783
+Chennai,OMR,3768,3,2,25,15961248
+Chennai,Velachery,1272,4,4,12,15503136
+Chennai,T. Nagar,3428,4,4,7,43251076
+Chennai,Adyar,2229,2,3,9,47767470
+Chennai,Velachery,2191,2,1,5,18570916
+Chennai,Velachery,952,4,4,8,23234512
+Chennai,OMR,1269,3,1,4,7139394
+Chennai,Adyar,1261,1,3,8,10210317
+Chennai,OMR,3478,1,2,2,31082886
+Chennai,Adyar,2521,2,3,13,35820889
+Chennai,OMR,2021,4,1,10,13395188
+Chennai,T. Nagar,729,3,4,2,15891471
+Chennai,OMR,1243,2,3,26,20513229
+Chennai,Adyar,999,2,4,24,18495486
+Chennai,T. Nagar,3521,1,2,14,24921638
+Chennai,T. Nagar,2436,4,3,29,35531496
+Chennai,T. Nagar,3077,1,1,8,60826136
+Chennai,Velachery,1313,3,1,27,14621568
+Chennai,Adyar,1466,4,3,0,13903544
+Chennai,Velachery,2894,1,4,25,34626710
+Chennai,Adyar,672,5,4,22,15816192
+Chennai,T. Nagar,2021,1,2,5,41190001
+Chennai,Adyar,3309,5,3,29,81017556
+Chennai,Adyar,744,3,2,22,16051800
+Chennai,Adyar,1015,4,2,10,22630440
+Chennai,Velachery,3799,4,2,0,62220022
+Chennai,Velachery,3467,2,3,28,18350831
+Chennai,OMR,3394,4,3,17,68080246
+Chennai,T. Nagar,2821,2,3,10,54580708
+Chennai,Velachery,3905,5,2,2,83582620
+Chennai,T. Nagar,2340,3,3,17,37507860
+Chennai,OMR,502,5,4,23,5059658
+Chennai,Adyar,3038,3,2,10,18455850
+Chennai,OMR,1277,5,4,24,28183390
+Chennai,T. Nagar,3011,3,3,13,43816072
+Chennai,Adyar,894,5,1,1,7377288
+Chennai,T. Nagar,628,2,1,15,6454584
+Chennai,Adyar,630,5,4,21,12633390
+Chennai,Velachery,701,3,2,19,4431722
+Chennai,Adyar,1354,4,1,14,33763344
+Chennai,Adyar,1978,5,4,26,31831954
+Chennai,Adyar,3873,5,3,16,20650836
+Chennai,Adyar,3917,3,1,30,43376858
+Chennai,Adyar,914,2,4,6,9439792
+Chennai,T. Nagar,2834,2,4,23,21133138
+Chennai,Velachery,3262,4,4,28,24174682
+Chennai,T. Nagar,3745,2,4,16,56395955
+Chennai,T. Nagar,2686,5,4,29,41751184
+Chennai,Velachery,2753,3,3,13,68136750
+Chennai,OMR,3883,3,2,18,84956157
+Chennai,T. Nagar,2036,5,3,11,38325664
+Chennai,OMR,2126,1,1,9,50005646
+Chennai,Adyar,2620,2,3,0,36263420
+Chennai,T. Nagar,1379,3,1,24,17984918
+Chennai,T. Nagar,886,1,4,11,8075890
+Chennai,T. Nagar,1585,3,2,7,19647660
+Chennai,Velachery,876,5,4,18,9744624
+Chennai,Adyar,3463,3,4,5,69256537
+Chennai,Adyar,2938,3,1,23,67230254
+Chennai,OMR,821,1,3,11,14967651
+Chennai,OMR,993,2,1,20,24541995
+Chennai,OMR,721,3,1,10,15639932
+Chennai,T. Nagar,1838,5,2,4,10393890
+Chennai,OMR,2325,5,1,7,42205725
+Chennai,Velachery,3720,4,2,4,55855800
+Chennai,Adyar,2449,5,1,17,41828920
+Chennai,Velachery,848,4,4,24,7014656
+Chennai,T. Nagar,2469,5,2,15,41856957
+Chennai,T. Nagar,2798,5,2,7,17758906
+Chennai,Velachery,3681,4,3,21,84199194
+Chennai,Adyar,960,4,4,11,14796480
+Chennai,T. Nagar,1813,3,1,24,25360244
+Chennai,T. Nagar,1932,5,4,19,16959096
+Chennai,OMR,683,2,2,21,11098067
+Kolkata,Park Street,3603,1,1,23,20850561
+Kolkata,Park Street,3043,2,3,0,46399664
+Kolkata,Salt Lake,1749,4,4,0,26014626
+Kolkata,Park Street,3531,5,2,6,77346555
+Kolkata,Behala,2747,4,2,22,12641694
+Kolkata,New Town,2887,5,1,8,27660347
+Kolkata,Salt Lake,1663,2,3,1,31987805
+Kolkata,Salt Lake,772,4,3,21,12199916
+Kolkata,Salt Lake,578,3,4,7,9521972
+Kolkata,Salt Lake,1792,4,1,5,18844672
+Kolkata,New Town,2796,1,1,7,59686212
+Kolkata,Behala,1866,4,4,23,17062704
+Kolkata,Salt Lake,1920,3,3,20,26699520
+Kolkata,Park Street,2553,3,1,20,31766979
+Kolkata,New Town,3837,1,3,7,34421727
+Kolkata,Behala,2109,2,1,23,34849116
+Kolkata,Park Street,2209,2,2,13,31447324
+Kolkata,Behala,2339,5,2,6,19975060
+Kolkata,Park Street,1065,3,2,13,9325140
+Kolkata,Park Street,1800,1,1,5,25932600
+Kolkata,Park Street,3478,1,3,28,61098026
+Kolkata,New Town,1742,4,3,4,17695236
+Kolkata,Salt Lake,1038,2,1,24,24967014
+Kolkata,Behala,2980,5,2,19,34591840
+Kolkata,Park Street,3315,1,3,2,65030355
+Kolkata,Park Street,2557,5,4,22,41558921
+Kolkata,Park Street,3990,4,4,15,33938940
+Kolkata,Park Street,1291,2,1,13,5797881
+Kolkata,Behala,2191,2,2,24,23450273
+Kolkata,Salt Lake,1225,4,4,22,17941350
+Kolkata,New Town,1510,4,4,24,8108700
+Kolkata,New Town,3449,3,4,19,78433709
+Kolkata,Salt Lake,2632,1,4,14,14183848
+Kolkata,Park Street,2624,5,4,23,13870464
+Kolkata,New Town,2614,1,2,9,48105442
+Kolkata,New Town,1747,3,4,5,31171721
+Kolkata,Behala,3011,1,2,14,56609811
+Kolkata,Salt Lake,3459,5,1,5,80189997
+Kolkata,Park Street,2110,4,3,14,10161760
+Kolkata,Park Street,2358,5,2,28,44563842
+Kolkata,Salt Lake,1524,3,2,22,12265152
+Kolkata,Salt Lake,967,4,3,2,20465588
+Kolkata,New Town,3477,5,2,12,76608741
+Kolkata,New Town,679,2,3,18,6055322
+Kolkata,Park Street,1092,2,1,13,15390648
+Kolkata,Behala,3490,4,3,20,34624290
+Kolkata,Salt Lake,1038,2,1,19,12760134
+Kolkata,Salt Lake,2378,4,4,17,9959064
+Kolkata,New Town,1474,2,4,14,25705086
+Kolkata,New Town,825,5,1,7,18096375
+Kolkata,Behala,3038,5,2,1,30550128
+Kolkata,Park Street,725,3,1,4,3669950
+Kolkata,Behala,1856,1,1,3,32780672
+Kolkata,Park Street,1160,3,2,30,21947200
+Kolkata,Behala,646,1,3,10,10385742
+Kolkata,New Town,3859,1,4,26,85040783
+Kolkata,Salt Lake,1699,4,2,3,22073408
+Kolkata,Behala,2658,4,2,22,28839300
+Kolkata,Salt Lake,947,5,1,15,22554699
+Kolkata,Behala,2249,5,3,8,47714784
+Kolkata,Behala,1031,5,4,16,25469824
+Kolkata,New Town,2517,2,2,22,34024806
+Kolkata,Park Street,506,1,1,14,12394470
+Kolkata,Salt Lake,3520,2,4,13,19324800
+Kolkata,Behala,1932,5,2,0,48282612
+Kolkata,Park Street,3326,3,3,25,20694372
+Kolkata,Behala,1729,5,3,24,7261800
+Kolkata,Salt Lake,3309,3,3,12,74922378
+Kolkata,Salt Lake,3908,2,2,10,58905284
+Kolkata,New Town,2443,1,2,15,22209313
+Kolkata,New Town,2699,3,4,25,47405236
+Kolkata,Salt Lake,3920,5,3,18,56204960
+Kolkata,Salt Lake,1353,5,3,25,21087858
+Kolkata,Salt Lake,1111,3,1,10,18103745
+Kolkata,Park Street,2838,5,4,5,66701514
+Kolkata,Salt Lake,3704,3,3,22,18653344
+Kolkata,Behala,2195,1,4,28,25872465
+Kolkata,Behala,2351,3,2,16,32693006
+Kolkata,Park Street,959,3,1,24,10186498
+Kolkata,Salt Lake,2317,5,1,25,45911355
+Kolkata,Park Street,1279,3,4,23,27061082
+Kolkata,Behala,3676,3,2,24,26537044
+Kolkata,Park Street,1340,1,4,12,28295440
+Kolkata,Salt Lake,516,3,1,21,12112068
+Kolkata,Salt Lake,1865,4,1,3,39273170
+Kolkata,Behala,592,5,3,20,6438592
+Kolkata,Behala,1321,2,3,8,28323561
+Kolkata,Behala,3665,4,1,8,32589180
+Kolkata,Park Street,1620,1,1,30,39547440
+Kolkata,Salt Lake,1346,5,3,17,19430856
+Kolkata,Behala,1079,3,2,5,6834386
+Kolkata,Behala,3011,3,4,1,24876882
+Kolkata,Salt Lake,2428,1,1,12,13990136
+Kolkata,Salt Lake,2246,4,2,22,52855118
+Kolkata,New Town,3024,3,3,10,31727808
+Kolkata,Salt Lake,3595,4,2,2,69541680
+Kolkata,Salt Lake,2366,3,4,15,27426672
+Kolkata,Park Street,1088,5,3,29,17308992
+Kolkata,New Town,1251,3,3,14,24987474
+Kolkata,Salt Lake,767,4,1,11,15097628
+Kolkata,New Town,3964,2,3,24,61136772
+Kolkata,Park Street,2580,1,4,26,19362900
+Kolkata,Behala,2777,1,3,17,53054585
+Kolkata,New Town,2918,4,2,19,34972230
+Kolkata,Park Street,2475,4,1,10,26786925
+Kolkata,New Town,3712,4,3,17,43571456
+Kolkata,Park Street,3214,1,4,3,75220456
+Kolkata,New Town,1832,5,1,26,34053216
+Kolkata,Park Street,1761,4,1,19,13318443
+Kolkata,New Town,1841,4,1,2,20490330
+Kolkata,Park Street,2878,1,2,21,25582542
+Kolkata,New Town,2676,3,4,19,61379412
+Kolkata,New Town,1301,2,3,9,29514486
+Kolkata,Behala,2280,3,1,18,9726480
+Kolkata,New Town,3971,2,3,1,63925158
+Kolkata,Salt Lake,503,5,3,3,6663241
+Kolkata,Salt Lake,1463,4,4,20,21102312
+Kolkata,New Town,2163,4,4,17,23622123
+Kolkata,Park Street,2445,2,2,17,40591890
+Kolkata,Behala,3940,4,2,9,31965220
+Kolkata,Park Street,547,1,1,4,10911556
+Kolkata,New Town,1056,1,2,20,18613056
+Kolkata,New Town,3731,5,4,19,36903321
+Kolkata,New Town,2586,4,4,12,40450212
+Kolkata,Park Street,1261,4,1,18,25627303
+Kolkata,Park Street,3416,5,3,13,74796736
+Kolkata,Behala,637,1,4,22,10241049
+Kolkata,Salt Lake,2876,4,1,4,61112124
+Kolkata,Behala,2404,5,1,16,57671960
+Kolkata,Salt Lake,1504,4,1,21,37245056
+Kolkata,Behala,3011,1,3,17,13106883
+Kolkata,New Town,2359,5,4,18,35061817
+Kolkata,New Town,1945,3,3,5,10030365
+Kolkata,Behala,3477,5,3,1,85603740
+Kolkata,New Town,2868,2,1,21,38890080
+Kolkata,Salt Lake,1674,4,1,4,34429158
+Kolkata,Salt Lake,3987,3,3,4,96397686
+Kolkata,Behala,1627,3,1,23,12454685
+Kolkata,Park Street,2923,2,4,11,28490481
+Kolkata,Behala,3705,2,4,5,78846105
+Kolkata,Salt Lake,1904,1,2,19,17233104
+Kolkata,New Town,3583,4,4,7,66009609
+Kolkata,Park Street,1363,5,3,1,17259669
+Kolkata,Salt Lake,715,2,4,12,14017575
+Kolkata,Behala,2450,5,2,12,41113450
+Kolkata,New Town,1575,2,4,0,21204225
+Kolkata,New Town,2064,3,1,3,44188176
+Kolkata,Behala,3958,4,3,10,50891964
+Kolkata,Behala,3786,1,3,20,87615612
+Kolkata,New Town,2388,2,2,16,35953728
+Kolkata,Park Street,1783,5,1,21,7625891
+Kolkata,Salt Lake,548,4,1,16,4057392
+Kolkata,New Town,1939,2,3,8,20022114
+Kolkata,Salt Lake,597,5,1,1,14010396
+Kolkata,Park Street,2955,1,1,2,70370370
+Kolkata,Park Street,2039,5,2,28,15561648
+Kolkata,Park Street,1537,3,4,21,9961297
+Kolkata,New Town,1632,4,3,8,15189024
+Kolkata,Salt Lake,1635,1,4,12,24361500
+Kolkata,Salt Lake,1557,3,2,14,9768618
+Kolkata,New Town,1321,5,4,5,26582483
+Kolkata,Salt Lake,1089,5,4,6,26264502
+Kolkata,Salt Lake,2308,3,1,1,14745812
+Kolkata,Salt Lake,2840,3,4,0,57674720
+Kolkata,Park Street,3174,1,1,21,53307330
+Kolkata,Behala,1120,3,4,18,4615520
+Kolkata,New Town,2458,4,4,27,15478026
+Kolkata,Park Street,513,4,4,3,11587131
+Kolkata,Behala,1865,3,4,1,46099070
+Kolkata,Salt Lake,1996,5,3,2,38045756
+Kolkata,Behala,3153,2,2,17,16673064
+Kolkata,New Town,3206,2,3,22,53803092
+Kolkata,Salt Lake,3083,3,4,2,76258005
+Kolkata,New Town,3511,2,2,1,36258097
+Kolkata,Salt Lake,3448,5,2,15,57716072
+Kolkata,Salt Lake,3747,5,3,15,80545512
+Kolkata,New Town,567,1,3,1,8542422
+Kolkata,Salt Lake,2160,1,2,25,45664560
+Kolkata,New Town,3277,5,2,23,75318568
+Kolkata,Park Street,795,1,2,15,3676080
+Kolkata,New Town,3032,1,2,22,25095864
+Kolkata,Salt Lake,1205,1,3,26,8661540
+Kolkata,New Town,3003,2,1,26,22474452
+Kolkata,Salt Lake,2536,5,2,2,26983040
+Kolkata,New Town,1881,4,3,3,43024113
+Kolkata,Park Street,1817,2,1,18,17594011
+Kolkata,Behala,758,1,3,4,13343074
+Kolkata,Park Street,3352,3,2,14,40167016
+Kolkata,Salt Lake,1046,1,4,24,9590774
+Kolkata,Salt Lake,2494,1,1,0,24638226
+Kolkata,Salt Lake,3394,5,3,13,66512218
+Kolkata,Park Street,1344,2,3,16,25212096
+Kolkata,New Town,1479,2,1,19,14639142
+Kolkata,New Town,3006,1,3,11,53272332
+Kolkata,Salt Lake,2784,2,2,3,59502432
+Kolkata,Salt Lake,3035,3,2,14,74439445
+Kolkata,Park Street,1632,1,2,3,14506848
+Kolkata,New Town,2537,2,2,21,13730244
+Kolkata,Salt Lake,3141,3,3,6,57301263
+Kolkata,Behala,1869,5,4,1,13869849
